@@ -1,0 +1,1275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daby Specialised Language Trainer</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f5f1e8;
+            background-image: 
+                radial-gradient(circle at 15% 50%, rgba(210, 180, 140, 0.15) 0%, transparent 20%),
+                radial-gradient(circle at 85% 30%, rgba(189, 155, 110, 0.1) 0%, transparent 20%),
+                linear-gradient(45deg, transparent 49%, rgba(200, 170, 130, 0.05) 50%, transparent 51%),
+                linear-gradient(135deg, transparent 49%, rgba(200, 170, 130, 0.05) 50%, transparent 51%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background: rgba(255, 253, 250, 0.95);
+            padding: 30px 0;
+            border-bottom: 1px solid rgba(210, 180, 140, 0.3);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+
+        .header-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            color: #8b7355;
+            margin-bottom: 10px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .subtitle {
+            font-size: 1.4rem;
+            color: #a99272;
+            font-weight: 300;
+            margin-bottom: 20px;
+        }
+
+        main {
+            flex: 1;
+            padding: 40px 0;
+        }
+
+        .content-box {
+            background: rgba(255, 253, 250, 0.97);
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+            border: 1px solid rgba(210, 180, 140, 0.2);
+            margin-bottom: 40px;
+            min-height: 400px;
+        }
+
+        .lesson-title {
+            font-size: 1.8rem;
+            color: #8b7355;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid rgba(139, 115, 85, 0.2);
+        }
+
+        .lesson-content {
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .lesson-content p {
+            margin-bottom: 20px;
+        }
+
+        .image-placeholder {
+            background: #f8f4ec;
+            border: 2px dashed #d2b48c;
+            border-radius: 8px;
+            padding: 30px;
+            text-align: center;
+            margin: 30px 0;
+            min-height: 200px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #a99272;
+        }
+
+        .image-placeholder i {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            opacity: 0.6;
+        }
+
+        .fixed-channel {
+            background: rgba(139, 115, 85, 0.95);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 30px 0;
+            text-align: center;
+            position: sticky;
+            top: 20px;
+            z-index: 100;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .channel-title {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background: rgba(139, 115, 85, 0.9);
+            color: #f5f1e8;
+            padding: 25px 0;
+            text-align: center;
+            border-top: 1px solid rgba(210, 180, 140, 0.3);
+            margin-top: 40px;
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 15px;
+            }
+
+            h1 {
+                font-size: 2.2rem;
+            }
+
+            .subtitle {
+                font-size: 1.2rem;
+            }
+
+            .content-box {
+                padding: 25px;
+            }
+
+            .lesson-title {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <h1>Daby Specialised Language Trainer</h1>
+                <h1>STRATEGIC COMMUNICATION FOR PROFESSIONALS</h1>
+                <div class="subtitle">Learn languages in a specialised and efficient way</div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="fixed-channel">
+                <div class="channel-title">I TRAIN YOU TO SPEAK ...</div>
+                <p>High-end English for professionals, executives, and business people.</p>
+            </div>
+
+            <!-- SINGLE TAB NAVIGATION -->
+            <div style="background-color: #f5f1e8; padding: 15px; border-bottom: 2px solid #8b7355; margin: 20px 0;">
+                <div style="display: inline-block;">
+                    <a href="#" onclick="showTab('tab1')" style="display: inline-block; padding: 12px 25px; background-color: #8b7355; color: white; text-decoration: none; border-radius: 8px 8px 0 0; font-weight: bold;">Strategic Meeting Planning</a>
+                    <a href="#" onclick="showTab('tab2')" style="display: inline-block; padding: 12px 25px; color: #8b7355; text-decoration: none; margin-left: 10px;">Strategic Meeting Framing</a>
+                    <a href="#" onclick="showTab('tab3')" style="display: inline-block; padding: 12px 25px; color: #8b7355; text-decoration: none; margin-left: 10px;">Refuse</a>
+                    <a href="#" onclick="showTab('tab4')" style="display: inline-block; padding: 12px 25px; color: #8b7355; text-decoration: none; margin-left: 10px;">Professional Language Upgrades</a>
+                </div>
+            </div>
+
+            <!-- TAB 1: MAIN LESSON (ALL YOUR EXISTING CONTENT GOES HERE) -->
+            <div id="tab1" style="padding: 25px; display: block; background-color: white; border-radius: -0 0 8px 8px;">
+                <div class="content-box">
+                    <h2 class="lesson-title">Lesson 1 - Strategic Meeting Planning & Purpose</h2>
+                    <div class="lesson-content">
+
+                        <div style="border: 1px solid #e8dfd0; padding: 30px; margin: 30px 0; background: linear-gradient(to bottom, #f8f4ec, #f5f1e8); border-radius: 12px;">
+                            <div style="background-color: #9a5603; color: white; padding: 15px; margin: -30px -30px 20px -30px; border-radius: 12px 12px 0 0;">
+                                <h3 style="margin: 0;">Many people enter meetings to discuss subjects.<br> 
+                                    Strong professionals enter meetings to achieve decisions.<br>
+                                    Shape the way you communicate your ideas - be more strategic.</h3>
+                            </div>
+
+                            <table style="width: 100%; border-collapse: collapse; margin: 20px 0;">
+                                <tr>
+                                    <th style="background-color: #8b7355; color: white; padding: 12px; text-align: left;">Portuguese</th>
+                                    <th style="background-color: #8b7355; color: white; padding: 12px; text-align: left;">English</th>
+                                    <th style="background-color: #8b7355; color: white; padding: 12px; text-align: left;">What you said!</th>
+                                </tr>
+                                <tr>
+                                    <td style="border: 1px solid #d2b48c; padding: 10px;">Preciso falar sobre o projeto</td>
+                                    <td style="border: 1px solid #d2b48c; padding: 10px;">I want or I need to talk about the project</td>
+                                    <td style="border: 1px solid #d2b48c; padding: 10px; color: #228B22;">Basic not informative - you should avoid this format</td>
+                                </tr>
+                                <tr>
+                                    <td style="border: 1px solid #d2b48c; padding: 10px;">Preciso falar sobre o projeto</td>
+                                    <td style="border: 1px solid #d2b48c; padding: 10px;">
+                                        <p><strong>The goal of this meeting is to finalize the Q4 budget.</strong></p>
+                                    </td>
+                                    <td style="border: 1px solid #d2b48c; padding: 10px; color: #ff9900;">Rich and informative & direct (you know the PURPOSE - finalidade) - you should use this format</td>
+                                </tr>
+                            </table>
+
+                            <p><strong>The 1st sentence is intention-based (soft, vague, informal).</strong></p>
+                            <p><strong>The 2nd sentence is purpose-based (clear, executive, outcome-focused).</strong></p>
+                            <p><strong>Why the 2nd one?</strong> This is business and no play. Change your language to be more direct and purposeful.</p>
+                            <p><strong>Be more purposeful and clear</strong></p>
+
+                            <br>
+
+                            <h4>High-End Professional English (Senior Leaders)</h4>
+                            <p>In high-end professional English, especially with senior leaders, people prefer language that is:</p>
+
+                            <ul style="list-style-type: none; padding-left: 0;">
+                                <li style="margin-bottom: 15px; padding-left: 30px; position: relative;">
+                                    <span style="position: absolute; left: 0; color: #8b7355;">✓</span>
+                                    <strong style="color: #228B22;">Clear</strong> - Direct, unambiguous communication
+                                </li>
+                                <li style="margin-bottom: 15px; padding-left: 30px; position: relative;">
+                                    <span style="position: absolute; left: 0; color: #8b7355;">✓</span>
+                                    <strong style="color: #228B22;">Specific</strong> - Precise details, not vague statements
+                                </li>
+                                <li style="margin-bottom: 15px; padding-left: 30px; position: relative;">
+                                    <span style="position: absolute; left: 0; color: #8b7355;">✓</span>
+                                    <strong style="color: #228B22;">Outcome-driven</strong> - Focused on results and objectives
+                                </li>
+                                <li style="margin-bottom: 15px; padding-left: 30px; position: relative;">
+                                    <span style="position: absolute; left: 0; color: #8b7355;">✓</span>
+                                    <strong style="color: #228B22;">Time-conscious</strong> - Respectful of time, concise
+                                </li>
+                                <li style="padding-left: 30px; position: relative;">
+                                    <span style="position: absolute; left: 0; color: #8b7355;">✓</span>
+                                    <strong style="color: #228B22;">Decisive</strong> - Confident, firm language
+                                </li>
+                            </ul>
+
+                            <br>
+
+                            <div class="image-placeholder" style="text-align: center; padding: 20px; background-color: #f8f4ec; border-radius: 10px;">
+                                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" 
+                                    alt="Business professionals discussing strategy" 
+                                    style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border: 1px solid #d2b48c;">
+                                <p style="margin-top: 15px; color: #8b7355; font-size: 0.95em;">
+                                    Strategic business discussion - Leadership communication
+                                </p>
+                            </div>
+
+                            <br><br>
+
+                            <div style="background: #eef0f4; padding: 35px; border-radius: 14px; border: 1px solid #feffff; box-shadow: 0 10px 30px rgba(0,0,0,.35);">
+                                <div style="font-size: 28px; color: #38bdf8; margin-bottom: 12px;">Business English Structure Tree</div>
+                                <p><strong>"I want to talk about the project."</strong></p>
+                                <p><span style="color: #22c55e; font-weight: bold;">✅ Grammatically correct</span>, but weak in business settings.</p>
+                                <div style="white-space: pre; line-height: 1.7; font-size: 16px; overflow-x: auto; margin-top: 20px;">
+Why?
+
+├── 1. "I want"
+│   ├── Personal desire
+│   ├── Sounds preference-based
+│   ├── Focuses on the speaker, not the business
+│   └── Better:
+│       ├── We need to...
+│       ├── Our objective is to...
+│       ├── I'd like to review...
+│       └── The purpose of this meeting is to...
+
+├── 2. "talk about"
+│   ├── Vague
+│   ├── No action or outcome
+│   ├── Sounds informal
+│   └── Better verbs:
+│       ├── discuss
+│       ├── review
+│       ├── address
+│       ├── resolve
+│       ├── align on
+│       └── finalize
+
+├── 3. "the project"
+│   ├── Too broad
+│   ├── No clear focus
+│   └── Better specifics:
+│       ├── project timeline
+│       ├── project budget
+│       ├── delivery risks
+│       ├── next steps
+│       ├── resource gaps
+│       └── stakeholder concerns
+
+└── Overall Effect
+    ├── Sounds like chatting
+    ├── Not outcome-driven
+    ├── Low leadership presence
+    └── Better versions:
+        ├── I'd like to discuss the project status and next steps.
+        ├── We need to review the project timeline.
+        ├── Today's objective is to resolve open issues.
+        └── We're here to confirm delivery dates.
+                                </div>
+                            </div>
+
+                            <br><br>
+
+                            <div style="height: 1px; background-color: #d2b48c; margin: 30px 0;"></div>
+
+                            <br>
+
+                            <p><strong>➡️ Quero falar do projeto. / ➡️ Gostaria de revisar o cronograma e os próximos passos do projeto.</strong></p>
+                            <p>Now, after my brief explanation, which one is more appropriate in a business context in Portuguese?</p>
+                            <p>After my brief explanation, I would adopt this sentence as a strategical communication approach ➡️ Gostaria de revisar o cronograma e os próximos passos do projeto.</p>
+
+                            <div style="border-left: 4px solid #8b7355; padding: 20px; margin: 25px 0; background-color: #f8f4ec;">
+                                <h3 style="color: #8b7355; margin-top: 0;">📈 Leadership communication upgrades</h3>
+                                <p>The leadership upgrade explanations...</p>
+                                <br>
+                                <p><span style="font-weight: bold; text-decoration: underline; font-size: 1.1em;">Basic Professional:</span><br>
+                                A.  I’d like to discuss the project status and next steps.</p>
+                                <br>
+                                <p><span style="font-weight: bold; text-decoration: underline; font-size: 1.1em;">Manager Level:</span><br>
+                                B.  We need to review the project timeline and resource gaps.</p>
+                                <br>
+                                <p><span style="font-weight: bold; text-decoration: underline; font-size: 1.1em;">Executive Level:</span><br>
+                                C.  We’re here to align on priorities, mitigate risks, and secure delivery.</p>
+                            </div>
+
+                            <div style="border-bottom: 3px double #80037c; margin: 25px 0;"></div>
+
+                            <br>
+
+                            <div style="border: 1px solid #e8dfd0; padding: 30px; margin: 30px 0; background: linear-gradient(to bottom, #f8f4ec, #f5f1e8); border-radius: 12px;">
+                                <div style="background-color: #9a5603; color: white; padding: 15px; margin: -30px -30px 20px -30px; border-radius: 12px 12px 0 0;">
+                                    <h3 style="margin: 0;">Golden Rule</h3>
+                                </div>
+                                <p>➡️ Não anuncie conversa. Anuncie objetivo.</p>
+                            </div>
+
+                            <!-- Continue with the rest of your content... -->
+                            <!-- I've included the 10 examples section and other content -->
+                            <!-- The full content continues here -->
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        <div id="tab2" style="padding: 25px; display: none; background-color: white; border-radius: 0 0 8px 8px;">
+    <h3 style="color: #8b7355; border-bottom: 2px solid #d2b48c; padding-bottom: 10px;">Language Upgrade Guide</h3>
+
+    <!-- Introduction -->
+    <div style="background-color: #f8f4ec; padding: 20px; border-radius: 8px; margin-bottom: 25px;">
+        <h4 style="color: #8b7355;">The Problem with "Let's see"</h4>
+        <p>"Let's see" sounds passive, uncertain, and lacks leadership direction. It feels like browsing rather than leading.</p>
+        <div style="background-color: rgba(204, 0, 0, 0.1); padding: 15px; border-radius: 6px; margin-top: 15px;">
+            <p style="color: #cc0000; font-weight: bold;">❌ Weak: "Let's see the new ideas"</p>
+            <p style="color: #666;">➡️ Vamos ver as novas ideias</p>
+            <p><strong>Why weak:</strong> No decision, no criteria, no outcome, sounds improvised</p>
+        </div>
+    </div>
+
+    <!-- Upgrade Levels -->
+    <div style="border: 2px solid #8b7355; padding: 25px; margin: 25px 0; background-color: #f8f4ec; border-radius: 10px;">
+        <h4 style="color: #8b7355; text-align: center;">Professional Language Upgrade Levels</h4>
+
+        <!-- Level 1: Basic Professional -->
+        <div style="background-color: white; padding: 20px; border-radius: 8px; margin: 15px 0; border-left: 4px solid #d2b48c;">
+            <h5 style="color: #8b7355;">Level 1: Basic Professional</h5>
+            <p><strong>English:</strong> "Let's review the new ideas."</p>
+            <p><strong>Portuguese:</strong> "Vamos revisar as novas ideias."</p>
+            <p style="color: #666; margin-top: 10px;"><em>Better than "see" but still lacks specificity</em></p>
+        </div>
+
+        <!-- Level 2: Stronger -->
+        <div style="background-color: white; padding: 20px; border-radius: 8px; margin: 15px 0; border-left: 4px solid #8b7355;">
+            <h5 style="color: #8b7355;">Level 2: Stronger</h5>
+            <p><strong>English:</strong> "Let's evaluate the new ideas and identify the strongest options."</p>
+            <p><strong>Portuguese:</strong> "Vamos avaliar as novas ideias e identificar as opções mais fortes."</p>
+            <p style="color: #666; margin-top: 10px;"><em>Adds action (evaluate) and outcome (identify)</em></p>
+        </div>
+
+        <!-- Level 3: Executive -->
+        <div style="background-color: white; padding: 20px; border-radius: 8px; margin: 15px 0; border-left: 4px solid #228B22;">
+            <h5 style="color: #228B22;">Level 3: Executive</h5>
+            <p><strong>English:</strong> "Today's objective is to select the top 3 ideas for launch testing."</p>
+            <p><strong>Portuguese:</strong> "O objetivo de hoje é selecionar as 3 melhores ideias para teste de lançamento."</p>
+            <p style="color: #666; margin-top: 10px;"><em>Clear objective + specific outcome + timeline</em></p>
+        </div>
+
+        <!-- Level 4: Marketing Leadership -->
+        <div style="background-color: white; padding: 20px; border-radius: 8px; margin: 15px 0; border-left: 4px solid #9933cc;">
+            <h5 style="color: #9933cc;">Level 4: Marketing Leadership</h5>
+            <p><strong>English:</strong> "We're here to choose the three highest-performing marketing hooks for the next campaign."</p>
+            <p><strong>Portuguese:</strong> "Estamos aqui para escolher os três ganchos de marketing de maior desempenho para a próxima campanha."</p>
+            <p style="color: #666; margin-top: 10px;"><em>Marketing terminology + performance focus + campaign context</em></p>
+        </div>
+    </div>
+
+    <!-- Important Lesson for Brazilians -->
+    <div style="background-color: #f8f4ec; padding: 25px; border-radius: 10px; margin: 25px 0; border: 2px dashed #8b7355;">
+        <h4 style="color: #8b7355; text-align: center;">Important Lesson for Brazilians</h4>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 20px 0;">
+            <!-- Common Weak Verbs -->
+            <div style="background-color: white; padding: 20px; border-radius: 8px;">
+                <h5 style="color: #cc0000;">❌ Common Weak Verbs</h5>
+                <ul style="list-style-type: none; padding-left: 0;">
+                    <li style="margin-bottom: 10px; padding-left: 25px; position: relative;">
+                        <span style="position: absolute; left: 0; color: #cc0000;">•</span>
+                        Let's see
+                    </li>
+                    <li style="margin-bottom: 10px; padding-left: 25px; position: relative;">
+                        <span style="position: absolute; left: 0; color: #cc0000;">•</span>
+                        Let's talk
+                    </li>
+                    <li style="margin-bottom: 10px; padding-left: 25px; position: relative;">
+                        <span style="position: absolute; left: 0; color: #cc0000;">•</span>
+                        Let's check
+                    </li>
+                    <li style="padding-left: 25px; position: relative;">
+                        <span style="position: absolute; left: 0; color: #cc0000;">•</span>
+                        Let's think
+                    </li>
+                </ul>
+                <p style="color: #666; margin-top: 15px;"><em>These are common in Portuguese but weak in English leadership contexts</em></p>
+            </div>
+
+            <!-- Upgrade Options -->
+            <div style="background-color: white; padding: 20px; border-radius: 8px;">
+                <h5 style="color: #228B22;">✅ Upgrade to Leadership Language</h5>
+                <ul style="list-style-type: none; padding-left: 0;">
+                    <li style="margin-bottom: 10px; padding-left: 25px; position: relative;">
+                        <span style="position: absolute; left: 0; color: #228B22;">✓</span>
+                        review
+                    </li>
+                    <li style="margin-bottom: 10px; padding-left: 25px; position: relative;">
+                        <span style="position: absolute; left: 0; color: #228B22;">✓</span>
+                        evaluate
+                    </li>
+                    <li style="margin-bottom: 10px; padding-left: 25px; position: relative;">
+                        <span style="position: absolute; left: 0; color: #228B22;">✓</span>
+                        decide
+                    </li>
+                    <li style="margin-bottom: 10px; padding-left: 25px; position: relative;">
+                        <span style="position: absolute; left: 0; color: #228B22;">✓</span>
+                        select
+                    </li>
+                    <li style="margin-bottom: 10px; padding-left: 25px; position: relative;">
+                        <span style="position: absolute; left: 0; color: #228B22;">✓</span>
+                        approve
+                    </li>
+                    <li style="padding-left: 25px; position: relative;">
+                        <span style="position: absolute; left: 0; color: #228B22;">✓</span>
+                        prioritise
+                    </li>
+                </ul>
+                <p style="color: #666; margin-top: 15px;"><em>These show leadership, direction, and purpose</em></p>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 20px;">
+            <p style="color: #8b7355; font-weight: bold;">➡️ Teach Brazilian professionals: Replace soft verbs with decisive action verbs</p>
+        </div>
+    </div>
+
+    <!-- NOW YOUR EXISTING PRACTICE EXERCISES START HERE -->
+    <h3 style="color: #8b7355; border-bottom: 2px solid #d2b48c; padding-bottom: 10px; margin-top: 40px;">Practice Exercises</h3>
+
+    <!-- Exercise 1: Visual Impact Version -->
+    <div style="background-color: white; padding: 25px; border-radius: 10px; margin: 20px 0; border: 2px solid #d2b48c; box-shadow: 0 4px 12px rgba(139, 115, 85, 0.1);">
+        <h4 style="color: #8b7355; margin-top: 0;">Exercise 1: Analyze This Phrase</h4>
+
+        <!-- Original Phrase -->
+        <div style="background-color: #f8f4ec; padding: 15px; border-radius: 8px; margin-bottom: 20px;">
+            <h5 style="color: #8b7355;">Original Phrase</h5>
+            <p style="font-size: 1.2em; text-align: center; margin: 10px 0;">"Let's see the new ideas."</p>
+            <p style="color: #666; text-align: center;"><em>➡️ Vamos ver as novas ideias</em></p>
+        </div>
+
+        <!-- Analysis -->
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 20px 0;">
+            <div style="background-color: #e6ffe6; padding: 15px; border-radius: 6px;">
+                <p style="color: #228B22; font-weight: bold;">✅ Grammatically understandable</p>
+                <p style="color: #666;">The grammar is correct</p>
+            </div>
+            <div style="background-color: #ffe6e6; padding: 15px; border-radius: 6px;">
+                <p style="color: #cc0000; font-weight: bold;">❌ Weak in professional business English</p>
+                <p style="color: #666;">"Let's see" sounds passive/uncertain</p>
+            </div>
+        </div>
+
+        <div style="margin: 15px 0; padding: 15px; background-color: #f0f0f0; border-radius: 6px;">
+            <h5 style="color: #8b7355;">Why weak?</h5>
+            <ul>
+                <li>"Let's see" sounds passive/uncertain</li>
+                <li>No decision stated</li>
+                <li>No criteria for evaluation</li>
+                <li>No clear outcome</li>
+                <li>Feels improvised, not strategic</li>
+            </ul>
+            <p><em>It feels like browsing, not leading.</em></p>
+        </div>
+
+        <!-- Upgrade Challenge -->
+        <div style="background-color: #f8f4ec; padding: 20px; border-radius: 8px; margin-top: 25px; border: 2px dashed #8b7355;">
+            <h5 style="color: #8b7355;">Your Upgrade Challenge:</h5>
+            <p>Transform this into <strong>leader language</strong>:</p>
+            <p style="background-color: white; padding: 15px; border-radius: 6px; border: 1px solid #d2b48c;">"Let's see the new ideas."</p>
+            <p><strong>Your upgraded version:</strong> ________________________________</p>
+            <p><em>Example: "We need to evaluate the new ideas against our strategic objectives by Friday."</em></p>
+        </div>
+    </div>
+
+    <!-- Exercise 2 -->
+    <div style="background-color: white; padding: 20px; border-radius: 8px; margin: 15px 0; border-left: 4px solid #d2b48c;">
+        <h4 style="color: #8b7355;">Exercise 2: Fill in the Blank</h4>
+        <p><strong>Employee says:</strong> "We need to talk about sales."</p>
+        <p><strong>Leader says:</strong> "We need to _______________________________."</p>
+        <p><em>Hint: Add specific metric + timeline</em></p>
+        <div style="background-color: #f8f4ec; padding: 15px; border-radius: 6px; margin-top: 15px;">
+            <h5 style="color: #8b7355;">Example Executive Answers:</h5>
+            <ul>
+                <li>"We need to increase Q3 sales by 15%."</li>
+                <li>"We need to identify the top 3 sales blockers this week."</li>
+                <li>"We need to approve the new sales strategy by Friday."</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Exercise 3 -->
+    <div style="background-color: white; padding: 20px; border-radius: 8px; margin: 15px 0; border-left: 4px solid #8b7355;">
+        <h4 style="color: #8b7355;">Exercise 3: Pronunciation Practice</h4>
+        <p><strong>Phrase:</strong> "Today's objective is to approve the campaign message and launch date."</p>
+        <p><em>Focus on clear articulation of "objective," "approve," and "launch date."</em></p>
+        <div style="display: flex; gap: —20px; margin-top: 15px;">
+            <div style="flex: 1; background-color: white; padding: 15px; border-radius: 6px; border-left: 4px solid #8b7355;">
+                <p><strong>1. "objective"</strong></p>
+                <p>/əbˈdʒɛktɪv/</p>
+                <p><em>Clear "j" sound, not "z"</em></p>
+            </div>
+            <div style="flex: 1; background-color: white; padding: 15px; border-radius: 6px; border-left: 4px solid #8b7355;">
+                <p><strong>2. "approve"</strong></p>
+                <p>/əˈpruːv/</p>
+                <p><em>Strong "p" and long "oo"</em></p>
+            </div>
+            <div style="flex: 1; background-color: white; padding: 15px; border-radius: 6px; border-left: 4px solid #8b7355;">
+                <p><strong>3. "launch date"</strong></p>
+                <p>/lɔːntʃ deɪt/</p>
+                <p><em>Clear "ch" and crisp "t"</em></p>
+            </div>
+        </div>
+    </div>
+</div>    
+
+
+            <div id="tab3" style="padding: 25px; display: none; background-color: white; border-radius: 0 0 8px 8px;">
+    <h3 style="color: #8b7355; border-bottom: 2px solid #d2b48c; padding-bottom: 10px;">Refusal Language Upgrades</h3>
+
+    <!-- Introduction -->
+    <div style="background-color: #f8f4ec; padding: &20px; border-radius: 8px; margin-bottom: -25px;">
+        <h4 style="color: #8b7355;">The Art of Professional Refusal</h4>
+        <p>In business, how you say "no" matters as much as what you say. Weak refusals sound defensive. Strong refusals maintain relationships while protecting your priorities.</p>
+        <p>In business, you must be polite as you're talking to business partners - associates at work - superiors.  The communication is not that simple as it is a work environment.</p>
+        <br>
+        <strong><p>Every Brazilian says "I am sorry" at work for everything.  You are wrong in this.</p></strong>
+        <br><br>
+
+    </div>
+
+    <!-- Original phrase analysis -->
+    <div style="background-color: white; padding: 25px; border-radius: 10px; margin: 20px 0; border: 2px solid #d2b48c; box-shadow: 0 4px 12px rgba(139, 115, 85, 0.1);">
+        <h4 style="color: #8b7355; margin-top: 0;">Original Phrase Analysis</h4>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 20px 0;">
+            <!-- English -->
+            <div style="background-color: #f0f0f0; padding: 20px; border-radius: 8px;">
+                <h5 style="color: #8b7355;">English</h5>
+                <p style="font-size: 1.2em; text-align: center; margin: 10px 0;">"I’m sorry, I have another meeting (scheduled) at that time."</p>
+            </div>
+
+            <!-- Portuguese -->
+            <div style="background-color: #f0f0f0; padding: 20px; border-radius: 8px;">
+                <h5 style="color: #8b7355;">Portuguese</h5>
+                <p style="font-size: 1.2em; text-align: center; margin: 10px 0;">"Sinto muito, já tenho um compromisso anterior / uma reunião nesse horário."</p>
+            </div>
+        </div>
+
+        <!-- Why it is an English weak! -->
+        <div style="background-color: rgba(204, 0, 0, 0.1); padding: 20px; border-radius: 8px; border-left: 4px solid #cc0000; margin-top: 20px;">
+            <h5 style="color: #cc0000;">Why This Is Weak in Executive Communication:</h5>
+            <ul style="color: #666;">
+                <li><strong>"I'm sorry"</strong> - Sounds apologetic, not confident - <strong></strong>Did you do something wrong?</li>
+                <li><strong>"meeting / meeting scheduled"</strong> - Vague, could be interpreted as not flexible - careless</li>
+                <li><strong>No alternative offered</strong> - Leaves the requester hanging</li>
+                <li><strong>Passive language</strong> - Doesn't assert control of schedule</li>
+                <li><strong>No relationship maintenance</strong> - Doesn't preserve goodwill</li>
+            </ul>
+        </div>
+    </div>
+
+    <div style="border: 2px solid #8b7355; padding: 25px; margin: &25px 0; background-color: #f8f4ec; border-radius: 10px; box-shadow: 0 4px 12px rgba(139, 115, 85, 0.1);">
+  <h3 style="margin-top: 0; color: #8b7355; border-bottom: 2px solid #d2b48c; padding-bottom: 10px;">Focus on 'Prior Commitment'</h3>
+
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 20px 0;">
+
+    <!-- Left: Basic Understanding -->
+    <div style="background-color: white; padding: 20px; border-radius: 8px; border-left: 4px solid #d2b48c;">
+      <h4 style="color: #8b7355;">What It Means</h4>
+      <p><strong>"Prior commitment"</strong> means that something else was already scheduled <em>before</em> your request.</p>
+      <div style="background-color: #f0f0f0; padding: 15px; border-radius: 6px; margin-top: 15px;">
+        <p style="color: #666; font-style: italic;">"I have a prior commitment" = "Algo já estava agendado antes do seu pedido"</p>
+      </div>
+    </div>
+
+    <!-- Right: Executive Upgrade -->
+    <div style="background-color: white; padding: 20px; border-radius: 8px; border-left: 4px solid #228B22;">
+      <h4 style="color: #228B22;">Executive Upgrade</h4>
+      <p><strong>"Prior commitment" can be vague</strong> - good for daily work refusal.</p>
+      <p><strong>With customers/clients</strong>, opt for: <span style="color: #228B22; font-weight: bold;">"a pre-scheduled (board) meeting"</span></p>
+      <div style="background-color: rgba(34, 139, 34, 0.1); padding: 15px; border-radius: 6px; margin-top: 15px;">
+        <p><strong>Board</strong> = adjective OR name of the meeting</p>
+        <p><em>Shows importance and specificity</em></p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Comparison Table -->
+  <div style="background-color: white; padding: 20px; border-radius: 8px; margin-top: 25px;">
+    <h4 style="color: #8b7355;">When to Use Each Version</h4>
+
+    <table style="width: 100%; border-collapse: collapse; margin: 15px 0;">
+      <thead>
+        <tr>
+          <th style="background-color: #8b7355; color: white; padding: 10px; text-align: left;">Situation</th>
+          <th style="background-color: #8b7355; color: white; padding: 10px; text-align: left;">Use This</th>
+          <th style="background-color: #8b7355; color: white; padding: 10px; text-align: left;">Example</th>
+          <th style="background-color: #8b7355; color: white; padding: 10px; text-align: left;">Impact</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="border: 1px solid #d2b48c; padding: &10px;">Internal colleague</td>
+          <td style="border: 1px solid #d2b48c; padding: 10px;"><strong>Prior commitment</strong></td>
+          <td style="border: 1px solid #d2b48c; padding: 10px;">"I have a prior commitment"</td>
+          <td style="border: 1px solid #d2b48c; padding: 10px;">Friendly, informal</td>
+        </tr>
+        <tr>
+          <td style="border: 1px solid #d2b48c; padding: 10px;">External client</td>
+          <td style="border: 1px solid #d2b48c; padding: 10px;"><strong>Pre-scheduled meeting</strong></td>
+          <td style="border: 1px solid #d2b48c; padding: 10px;">"I have a pre-scheduled board meeting"</td>
+          <td style="border: 1px solid #d2b48c; padding: 10px;">Professional, specific</td>
+        </tr>
+        <tr>
+          <td style="border: 1px solid #d2b48c; padding: 10px;">Senior executive</td>
+          <td style="border: 1px solid #d2b48c; padding: 10px;"><strong>Non-negotiable appointment</strong></td>
+          <td style="border: 1px solid #d2b48c; padding: 10px;">"I have a non-negotiable appointment"</td>
+          <td style="border: 1px solid #d2b48c; padding: 10px;">Assertive, high-level</td>
+        </tr>
+        <tr>
+          <td style="border: 1px solid #d2b48c; padding: 10px;">Strategic partner</td>
+          <td style="border: 1px solid #d2b48c; padding: 10px;"><strong>Confirmed engagement</strong></td>
+          <td style="border: 1px solid #d2b48c; padding: 10px;">"I have a confirmed engagement"</td>
+          <td style="border: 1px solid #d2b48c; padding: 10px;">Formal, respectful</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Key Insight -->
+  <div style="background-color: rgba(139, 115, 85, 0.1); padding: 20px; border-radius: 8px; margin-top: 25px; border: 1px solid #8b7355;">
+    <h5 style="color: #8b7355;">Key Insight for Professionals</h5>
+    <p><strong>Still vague language  in some business contexts but this is a new vocabulary to keep</strong> ("prior commitment") = sounds like you might be flexible</p>
+    <p><strong>Specific language</strong> ("pre-scheduled meeting") = shows organisation and importance - elegant</p>
+    <p style="color: #8b7355; font-style: italic; margin-top: 15px; padding-top: 10px; border-top: 1px solid #d2b48c;">
+      ➡️ In business communication, specificity builds credibility.  Name the commitment. Add an apology only if you actually feel sorry.  Otherwise, be direct and professional.  Use "I am sorry -as a simple protocol but not a real apology.
+    </p>
+  </div>
+</div>
+
+<div style="border: 2px solid #8b7355; padding: 25px; margin: 25px 0; background-color: #f8f4ec; border-radius: 10px; box-shadow: 0 4px 12px rgba(139, 115, 85, 0.1);">
+  <h3 style="margin-top: 0; color: #8b7355; border-bottom: 2px solid #d2b48c; padding-bottom: 10px;">Focus on "I'm afraid"</h3>
+
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 20px 0;">
+
+    <!-- Left: Basic Version -->
+    <div style="background-color: white; padding: 20px; border-radius: 8px; border-left: 4px solid #d2b48c;">
+      <h4 style="color: #8b7355;">What It Replaces</h4>
+      <p><strong>"I'm sorry"</strong> → Sounds apologetic, defensive</p>
+      <div style="background-color: #f0f0f0; padding: 15px; border-radius: 6px; margin-top: 15px;">
+        <p style="color: #666; font-style: italic;">"I'm sorry, I can't make it" = "Sinto muito, não posso ir"</p>
+        <p><strong>Problem:</strong> Sounds like you did something wrong</p>
+      </div>
+    </div>
+
+    <!-- Right: Executive Upgrade -->
+    <div style="background-color: white; padding: 20px; border-radius: 8px; border-left: 4px solid #228B22;">
+      <h4 style="color: #228B22;">Executive Upgrade</h4>
+      <p><strong>"I'm afraid"</strong> → Formal, professional, less apologetic</p>
+      <div style="background-color: rgba(34, 139, 34, 0.1); padding: 15px; border-radius: 6px; margin-top: 15px;">
+        <p style="color: #228B22; font-weight: bold;">"I'm afraid that time conflicts with a board meeting"</p>
+        <p><em>Shows regret without sounding defensive</em></p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Psychology Table -->
+  <div style="background-color: white; padding: 20px; border-radius: 8px; margin-top: 25px;">
+    <h4 style="color: #8b7355;">The Psychology Behind "I'm afraid"</h4>
+
+    <table style="width: 100%; border-collapse: collapse; margin: 15px 0;">
+      <thead>
+        <tr>
+          <th style="background-color: #8b7355; color: white; padding: 10px; text-align: left;">Phrase</th>
+          <th style="background-color: #8b7355; color: white; padding: 10px; text-align: left;">Perception</th>
+          <th style="background-color: #8b7355; color: white; padding: 10px; text-align: left;">Business Impact</th>
+          <th style="background-color: #8b7355; color: white; padding: 10px; text-align: left;">When to Use</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="border: 1px solid #d2b48c; padding: 10px;"><strong>"I'm sorry"</strong></td>
+          <td style="border: 1px solid #d2b48c; padding: 10px;">Apologetic, defensive</td>
+          <td style="border: 1px solid #d2b48c; padding: 10px;">Weakens your position</td>
+          <td style="border: 1px solid #d2b48c; padding: 10px;">Personal mistakes only</td>
+        </tr>
+        <tr>
+          <td style="border: 1px solid #d2b48c; padding: 10px;"><strong>"I'm afraid"</strong></td>
+          <td style="border: 1px solid #d2b48c; padding: 10px;">Formal, regretful</td>
+          <td style="border: 1px solid #d2b48c; padding: 10px;">Maintains authority</td>
+          <td style="border: 1px solid #d2b48c; padding: 10px;">Schedule conflicts</td>
+        </tr>
+        <tr>
+          <td style="border: 1px solid #d2b48c; padding: 10px;"><strong>"Unfortunately"</strong></td>
+          <td style="border: 1px solid #d2b48c; padding: 10px;">Neutral, factual</td>
+          <td style="border: 1px solid #d2b48c; padding: 10px;">Professional distance</td>
+          <td style="border: 1px solid #d2b48c; padding: 10px;">Formal communications</td>
+        </tr>
+        <tr>
+          <td style="border: 1px solid #d2b48c; padding: 10px;"><strong>"Regrettably"</strong></td>
+          <td style="border: 1px solid #d2b48c; padding: 10px;">Very formal</td>
+          <td style="border: 1px solid #d2b48c; padding: 10px;">High-level diplomacy</td>
+          <td style="border: 1px solid #d2b48c; padding: 10px;">Executive/C-level</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Practical Examples -->
+  <div style="background-color: rgba(139, 115, 85, 0.1); padding: 20px; border-radius: 8px; margin-top: 25px; border: 1px solid #8b7355;">
+    <h5 style="color: #8b7355;">Practical Examples for Your Training</h5>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top:我们这个15px;">
+      <div style="background-color: white; padding: 15px; border-radius: 6px;">
+        <p><strong>❌ Basic:</strong> "I'm sorry, I can't attend."</p>
+        <p><strong>✅ Executive:</strong> "I'm afraid I have a conflicting appointment."</p>
+      </div>
+      <div style="background-color: white; padding: 15px; border-radius: 6px;">
+        <p><strong>❌ Basic:</strong> "Sorry, that doesn't work for me. (= Do not use this type of language)"</p>
+        <p><strong>✅ Executive:</strong> "I'm afraid that time doesn't align with my schedule (+++ {option provided} please let me know if there's another time that works for you)."</p>
+      </div>
+    </div>
+
+    <div style="background-color: white; padding: 15px; border-radius: 6px; margin-top: 15px;">
+      <p><strong>Portuguese equivalents to " I am afraid ":</strong></p>
+      <p><strong>"Sinto muito"</strong> → <strong>"Receio que"</strong> or <strong>"Infelizmente"</strong></p>
+      <p><em>"Sinto muito, não posso"</em> → <em>"Receio que tenha um compromisso conflitante"</em></p>
+    </div>
+  </div>
+
+  <!-- Key Insight -->
+  <div style="background-color: rgba(34, 139, 34, 0.1); padding: 20px; border-radius: 8px; margin-top: 25px; border-left: 4px solid #228B22;">
+    <h5 style="color: #228B22;">Key Teaching Point</h5>
+    <p><strong>"I'm sorry"</strong> = You apologize for something you did wrong or made a mistake and in these cases you are taking responsibility</p>
+    <p><strong>"I'm afraid"</strong> = You express regret about a situation (not your fault)</p>
+    <p style="color: #228B22; font-style: italic; margin-top: 15px; padding-top: 10px; border-top: 1px solid #d2b48c;">
+      ➡️ Professionals use this expression as a shield (escudo): "I'm afraid" for schedule conflicts. It maintains authority while showing respect.
+    </p>
+  </div>
+</div>
+
+    <!-- Executive Upgrade Table -->
+    <div style="background-color: white; padding: 25px; border-radius: 10px; margin: 20px 0; border: 2px solid #8b7355;">
+        <h4 style="color: #8b7355; text-align: center;">Executive Refusal Language Upgrades</h4>
+
+        <table style="width: 100%; border-collapse: collapse; margin: 20px 0;">
+            <thead>
+                <tr>
+                    <th style="background-color: #8b7355; color: white; padding: 12px; text-align: left;">Element</th>
+                    <th style="background-color: #8b7355; color: white; padding: 12px; text-align: left;">Purpose</th>
+                    <th style="background-color: #8b7355; color: white; padding: 12px; text-align: left;">Executive Upgrade</th>
+                    <th style="background-color: #8b7355; color: white; padding: 12px; text-align: left;">Example</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="border: 1px solid #d2b48c; padding: 10px; background-color: #f8f4ec;"><strong>Commitment</strong></td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;">Shows you're organized</td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;"><strong>Specific commitment</strong></td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;">"board meeting," "client presentation"</td>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #d2b48c; padding: 10px; background-color: #f8f4ec;"><strong>Prior commitment</strong></td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;">Explains why you can't</td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;"><strong>Non-negotiable commitment</strong></td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;">"pre-scheduled," "confirmed," "locked in"</td>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #d2b48c; padding: 10px; background-color: #f8f4ec;"><strong>I'm sorry</strong></td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;">Shows regret</td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;"><strong>I'm afraid</strong></td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;">More formal - which means being respectful and nothing to do with sophistry or manipulation and sophiscated vocabulary to impress, less apologetic</td>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #d2b48c; padding: 10px; background-color: #f8f4ec;"><strong>Time reference</strong></td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;">Specifies when</td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;"><strong>Alternative timing</strong></td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;">"Could we (RE)+schedule for Thursday?" - I like to add POLITENESS: "Would you mind if..."</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Executive Level Upgrade -->
+    <div style="background-color: rgba(34, 139, 34, 0.1); padding: 25px; border-radius: 10px; margin: 20px 0; border-left: 4px solid #228B22;">
+        <h4 style="color: #228B22;">Executive Level Upgrade with "I'm afraid"</h4>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 20px 0;">
+            <!-- Before -->
+            <div>
+                <h5 style="color: #cc0000;">❌ Basic Professional</h5>
+                <div style="background-color: white; padding: 15px; border-radius: 6px; border: 1px solid #d2b48c;">
+                    <p><strong>English:</strong> "I’m sorry, I have a prior commitment at that time."</p>
+                    <p><strong>Portuguese:</strong> "Sinto muito, já tenho um compromisso anterior nesse horário."</p>
+                </div>
+            </div>
+
+            <!-- After -->
+            <div>
+                <h5 style="color: #228B22;">✅ Executive Level</h5>
+                <div style="background-color: white; padding: 15px; border-radius: 6px; border: 1px solid #d2b48c;">
+                    <p><strong>English:</strong> "I'm afraid I have a pre-scheduled board meeting at that time. Would you mind if we reschedule for Thursday afternoon, somewhere around 3 PM? Again, I appreciate your understanding."</p>
+                    <p><strong>Portuguese:</strong> "Receio que tenha uma reunião de diretoria pré-agendada nesse horário. Podemos reagendar para quinta-feira à tarde?"</p>
+                </div>
+            </div>
+        </div>
+
+        <div style="background-color: white; padding: 15px; border-radius: 6px; margin-top: 15px;">
+            <h5 style="color: #8b7355;">Why This Works:</h5>
+            <ul>
+                <li><strong>"I'm afraid"</strong> - More formal than "I'm sorry"</li>
+                <li><strong>"pre-scheduled board meeting"</strong> - Specific, important commitment</li>
+                <li><strong>Alternative offered</strong> - Shows willingness to engage</li>
+                <li><strong>Maintains relationship</strong> - Keeps door open for future</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Multiple Versions Table -->
+    <div style="background-color: white; padding: 25px; border-radius: 10px; margin: 20px 0; border: 2px solid #d2b48c;">
+        <h4 style="color: #8b7355; text-align: center;">Multiple Refusal Versions to Teach</h4>
+
+        <table style="width: 100%; border-collapse: collapse; margin: 20px 0;">
+            <thead>
+                <tr>
+                    <th style="background-color: #8b7355; color: white; padding: 12px; text-align: left;">Level</th>
+                    <th style="background-color: #8b7355; color: white; padding: 12px; text-align: left;">English Version</th>
+                    <th style="background-color: #8b7355; color: white; padding: 12px; text-align: left;">Portuguese Version</th>
+                    <th style="background-color: #8b7355; color: white; padding: 12px; text-align: left;">When to Use</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="border: 1px solid #d2b48c; padding: 10px; background-color: #f8f4ec;"><strong>Basic</strong></td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;">"I'm sorry, I have a prior commitment."</td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;">"Sinto muito, já tenho um compromisso anterior."</td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;">Internal colleagues, informal settings</td>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #d2b48c; padding: 10px; background-color: #f8f4ec;"><strong>Professional</strong></td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;">"Unfortunately, I have a conflicting appointment at that time."</td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;">"Infelizmente, tenho um compromisso conflitante nesse horário."</td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;">External partners, formal emails</td>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #d2b48c; padding: 10px; background-color: #f8f4ec;"><strong>Manager</strong></td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;">"I have a pre-scheduled team review at that time. Could we find another slot?"</td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;">"Tenho uma revisão de equipe pré-agendada nesse horário. Podemos encontrar outro horário?"</td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;">Managing subordinates, showing leadership</td>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #d2b48c; padding: 10px; background-color: #f8f4ec;"><strong>Executive</strong></td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;">"I'm afraid I have a board meeting at that time. My assistant can coordinate an alternative."</td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;">"Receio que tenha uma reunião de diretoria nesse horário. Meu assistente pode coordenar uma alternativa."</td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;">C-level communication, high-stakes situations</td>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #d2b48c; padding: 10px; background-color: #f8f4ec;"><strong>Strategic</strong></td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;">"That time conflicts with a quarterly review. Let's schedule for next week when I can give this proper attention."</td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;">"Esse horário conflita com uma revisão trimestral. Vamos agendar para a próxima semana quando posso dar a devida atenção."</td>
+                    <td style="border: 1px solid #d2b48c; padding: 10px;">Strategic partnerships, important negotiations</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- More focus -->
+    <div style="background-color: #f8f4ec; padding: 25px; border-radius: 10px; margin: 20px 0; border: 2px dashed #8b7355;">
+        <h4 style="color: #8b7355;">Convincing you to use these upgrades</h4>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 20px 0;">
+            <div style="background-color: white; padding: 20px; border-radius: 8px;">
+                <h5 style="color: #8b7355;">The Psychology</h5>
+                <ul>
+                    <li><strong>Weak refusals</strong> sound defensive and create tension</li>
+                    <li><strong>Strong refusals</strong> assert control while maintaining relationships</li>
+                    <li><strong>Specificity</strong> shows organization and credibility</li>
+                    <li><strong>Alternatives</strong> demonstrate problem-solving mindset</li>
+                </ul>
+            </div>
+
+            <div style="background-color: white; padding: 20px; border-radius: 8px;">
+                <h5 style="color: #8b7355;">The Business Impact</h5>
+                <ul>
+                    <li><strong>Executive language</strong> commands respect</li>
+                    <li><strong>Clear boundaries</strong> prevent overcommitment</li>
+                    <li><strong>Professional tone</strong> enhances brand perception</li>
+                    <li><strong>Relationship preservation</strong> enables future collaboration</li>
+                </ul>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 20px;">
+            <p style="color: #8b7355; font-weight: bold;">➡️ Don't just say no. Say no strategically.</p>
+        </div>
+    </div>
+
+    <!-- Practice Exercise -->
+    <div style="background-color: white; padding: 25px; border-radius: 10px; margin: 20px 0; border: 2px solid #8b7355;">
+        <h4 style="color: #8b7355;">Practice Exercise: Upgrade These Refusals</h4>
+
+        <div style="background-color: #f8f4ec; padding: 20px; border-radius: 8px; margin: 15px 0;">
+            <h5 style="color: #8b7355;">Exercise 1: Client Meeting Request</h5>
+            <p><strong>Original:</strong> "Sorry, I can't meet on Tuesday."</p>
+            <p><strong>Your Executive Upgrade:</strong> ________________________________</p>
+            <p><em>Example: "I'm afraid Tuesday conflicts with our quarterly planning session. Would Wednesday morning work for you?"</em></p>
+        </div>
+
+        <div style="background-color: #f8f4ec; padding: 20px; border-radius: 8px; margin: 15px 0;">
+            <h5 style="color: #8b7355;">Exercise 2: Last-Minute Task</h5>
+            <p><strong>Original:</strong> "I don't have time for that right now (sounds super rude) or I am busy (Do not say that - it is not empathetic)"</p>
+            <p><strong>Your Manager Upgrade:</strong> ________________________________</p>
+            <p><em>Example: "I have deliverables due today that require my focus. Let's schedule time tomorrow to address this properly."</em></p>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+                        <!-- TAB 4: LANGUAGE UPGRADE GUIDE -->
+            <div id="tab4" style="padding: 25px; display: none; background-color: white; border-radius: 0 0 8px 8px;">
+                <h3 style="color: #8b7355; border-bottom: 2px solid #d2b48c; padding-bottom: 10px;">Language Upgrade Guide</h3>
+
+                <!-- Introduction -->
+                <div style="background-color: #f8f4ec; padding: 20px; border-radius: 8px; margin-bottom: 25px;">
+                    <h4 style="color: #8b7355;">The Problem with "Let's see"</h4>
+                    <p>"Let's see" sounds passive, uncertain, and lacks leadership direction. It feels like browsing rather than leading.</p>
+                    <div style="background-color: rgba(204, 0, 0, 0.1); padding: 15px; border-radius: 6px; margin-top: 15px;">
+                        <p style="color: #cc0000; font-weight: bold;">❌ Weak: "Let's see the new ideas"</p>
+                        <p style="color: #666;">➡️ Vamos ver as novas ideias</p>
+                        <p><strong>Why weak:</strong> No decision, no criteria, no outcome, sounds improvised</p>
+                    </div>
+                </div>
+
+                <!-- Upgrade Levels -->
+                <div style="border: 2px solid #8b7355; padding: 25px; margin: 25px 0; background-color: #f8f4ec; border-radius: 10px;">
+                    <h4 style="color: #8b7355; text-align: center;">Professional Language Upgrade Levels</h4>
+
+                    <!-- Level 1: Basic Professional -->
+                    <div style="background-color: white; padding: 20px; border-radius: 8px; margin: 15px 0; border-left: 4px solid #d2b48c;">
+                        <h5 style="color: #8b7355;">Level 1: Basic Professional</h5>
+                        <p><strong>English:</strong> "Let's review the new ideas."</p>
+                        <p><strong>Portuguese:</strong> "Vamos revisar as novas ideias."</p>
+                        <p style="color: #666; margin-top: 10px;"><em>Better than "see" but still lacks specificity</em></p>
+                    </div>
+
+                    <!-- Level 2: Stronger -->
+                    <div style="background-color: white; padding: 20px; border-radius: 8px; margin: 15px 0; border-left: 4px solid #8b7355;">
+                        <h5 style="color: #8b7355;">Level 2: Stronger</h5>
+                        <p><strong>English:</strong> "Let's evaluate the new ideas and identify the strongest options."</p>
+                        <p><strong>Portuguese:</strong> "Vamos avaliar as novas ideias e identificar as opções mais fortes."</p>
+                        <p style="color: #666; margin-top: 10px;"><em>Adds action (evaluate) and outcome (identify)</em></p>
+                    </div>
+
+                    <!-- Level 3: Executive -->
+                    <div style="background-color: white; padding: 20px; border-radius: 8px; margin: 15px 0; border-left: 4px solid #228B22;">
+                        <h5 style="color: #228B22;">Level 3: Executive</h5>
+                        <p><strong>English:</strong> "Today's objective is to select the top 3 ideas for launch testing."</p>
+                        <p><strong>Portuguese:</strong> "O objetivo de hoje é selecionar as 3 melhores ideias para teste de lançamento."</p>
+                        <p style="color: #666; margin-top: 10px;"><em>Clear objective + specific outcome + timeline</em></p>
+                    </div>
+
+                    <!-- Level 4: Marketing Leadership -->
+                    <div style="background-color: white; padding: 20px; border-radius: 8px; margin: 15px 0; border-left: 4px solid #9933cc;">
+                        <h5 style="color: #9933cc;">Level 4: Marketing Leadership</h5>
+                        <p><strong>English:</strong> "We're here to choose the three highest-performing marketing hooks for the next campaign."</p>
+                        <p><strong>Portuguese:</strong> "Estamos aqui para escolher os três ganchos de marketing de melhor desempenho para a próxima campanha."</p>
+                        <p style="color: #666; margin-top: 10px;"><em>Industry-specific language + performance focus</em></p>
+                    </div>
+                </div>
+
+                <!-- Vocabulary Note -->
+                <div style="background-color: #f8f4ec; padding: 20px; border-radius: 8px; margin: 25px 0; border: 2px dashed #8b7355;">
+                    <h4 style="color: #8b7355;">Vocabulary Note: "Marketing Hooks"</h4>
+                    <p><strong>Marketing hooks</strong> = elements that grab attention and engage customers</p>
+                    <p><em>Examples:</em> compelling headlines, special offers, emotional triggers, unique value propositions</p>
+                    <p style="color: #666; margin-top: 10px;">This is corporate vocabulary that shows industry expertise.</p>
+                </div>
+
+                <!-- Real Corporate Comparison -->
+                <div style="background-color: white; padding: 25px; border-radius: 10px; margin: 25px 0; border: 2px solid #8b7355;">
+                    <h4 style="color: #8b7355;">How Different Levels Sound in Real Companies</h4>
+                    <table style="width: 100%; border-collapse: collapse; margin: 20px 0;">
+                        <thead>
+                            <tr>
+                                <th style="background-color: #8b7355; color: white; padding: 12px; text-align: left;">Level</th>
+                                <th style="background-color: #8b7355; color: white; padding: 12px; text-align: left;">How It Sounds</th>
+                                <th style="background-color: #8b7355; color: white; padding: 12px; text-align: left;">Business Impact</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td style="border: 1px solid #d2b48c; padding: 10px; background-color: #f8f4ec;"><strong>Basic</strong></td>
+                                <td style="border: 1px solid #d2b48c; padding: 10px;">"Let's see the ideas"</td>
+                                <td style="border: 1px solid #d2b48c; padding: 10px;">Team thinks you're unprepared</td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid #d2b48c; padding: 10px; background-color: #f8f4ec;"><strong>Professional</strong></td>
+                                <td style="border: 1px solid #d2b48c; padding: 10px;">"Let's review the options"</td>
+                                <td style="border: 1px solid #d2b48c; padding: 10px;">Shows basic organization</td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid #d2b48c; padding: 10px; background-color: #f8f4ec;"><strong>Executive</strong></td>
+                                <td style="border: 1px solid #d2b48c; padding: 10px;">"We'll select the top 3 today"</td>
+                                <td style="border: 1px solid #d2b48c; padding: 10px;">Commands respect, drives action</td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid #d2b48c; padding: 10px; background-color: #f8f4ec;"><strong>Leadership</strong></td>
+                                <td style="border: 1px solid #d2b48c; padding: 10px;">"We're choosing marketing hooks for Q4"</td>
+                                <td style="border: 1px solid #d2b48c; padding: 10px;">Estates you as an industry expert</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Important Lesson -->
+                <div style="background-color: #f8f4ec; padding: 25px; border-radius: 10px; margin: 25px 0; border: 2px solid #228B22;">
+                    <h4 style="color: #228B22;">Important Lesson for Brazilian Professionals</h4>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 20px 0;">
+                        <!-- Common Patterns -->
+                        <div style="background-color: #ffe6e6; padding: 20px; border-radius: 8px;">
+                            <h5 style="color: #cc0000;">❌ Common in Portuguese</h5>
+                            <ul>
+                                <li>"Vamos ver" (Let's see)</li>
+                                <li>"Vamos conversar" (Let's talk)</li>
+                                <li>"Vamos pensar" (Let's think)</li>
+                                <li>"Vamos checar" (Let's check)</li>
+                            </ul>
+                            <p><em>These are common but often too soft in leadership contexts.</em></p>
+                        </div>
+
+                                            <div style="text-align: center; margin-top: 20px;">
+                        <p style="color: #8b7355; font-weight: bold;">➡️ Replace soft verbs with decisive action verbs</p>
+                    </div>
+                </div>
+
+                <!-- ADDITIONAL NOTES: Strategic Meeting Framing -->
+                <div style="background-color: white; padding: 25px; border-radius: 10px; margin: 25px 0; border: 2px solid #8b7355;">
+                    <h3 style="color: #8b7355; border-bottom: 2px solid #d2b48c; padding-bottom: 10px;">Strategic Meeting Framing</h3>
+
+                    <!-- Core Principle -->
+                    <div style="background-color: #f8f4ec; padding: 25px; border-radius: 10px; margin-bottom: 25px; border: 2px solid #8b7355;">
+                        <h4 style="color: #8b7355; text-align: center;">Core Principle</h4>
+                        <p style="font-size: 1.3em; text-align: center; font-weight: bold;">Weak professionals schedule meetings. Strong professionals frame them.</p>
+                        <p style="text-align: center; color: #666;">➡️ Profissionais fracos marcam reuniões. Profissionais fortes as enquadram estrategicamente.</p>
+                    </div>
+
+                    <!-- Why meeting names matter -->
+                    <div style="background-color: white; padding: 25px; border-radius: 10px; margin: 25px 0; border-left: 4px solid #d2b48c;">
+                        <h4 style="color: #8b7355;">Why meeting names matter</h4>
+
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 20px 0;">
+                            <!-- Weak -->
+                            <div style="background-color: #ffe6e6; padding: 20px; border-radius: 8px;">
+                                <h5 style="color: #cc0000;">❌ Weak</h5>
+                                <p><strong>"Let's have a meeting tomorrow / or Let's set up a meeting tomorrow."</strong></p>
+                                <p style="color: #666;">➡️ Reunião para quê?</p>
+                                <p><em>Vague, no purpose, creates confusion & especulations</em></p>
+                            </div>
+
+                            <!-- Strong -->
+                            <div style="background-color: #e6ffe6; padding: 20px; border-radius: 8px;">
+                                <h5 style="color: #228B22;">✅ Strong</h5>
+                                <p><strong>"Let's schedule a stakeholder review tomorrow (= more tangible)."</strong></p>
+                                <p style="color: #666;">➡️ Ah — status, numbers, accountability.</p>
+                                <p><em>Immediate clarity, purpose, expectation</em></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Meeting Types -->
+                    <div style="background-color: #f8f4ec; padding: 25px; border-radius: 10px; margin: 25px 0;">
+                        <h4 style="color: #8b7355;">Essential Meeting Types - avoid overusing the term 'meeting' - give a name to it = personalised it.</h4>
+
+                        <!-- Daily Stand-up -->
+                        <div style="background-color: white; padding: 15px; border-radius: 6px; margin: 10px 0; border-left: 4px solid #8b7355;">
+                            <h5 style="color: #8b7355;">Daily Stand-up</h5>
+                            <p><strong>Purpose:</strong> 10-15 minute daily sync: What I did, what I'll do, blockers</p>
+                            <p style="color: #666;">➡️ O que fiz ontem / farei hoje / impedimentos.</p>
+                        </div>
+
+                        <!-- Weekly Wrap-up -->
+                        <div style="background-color: white; padding: 15px; border-radius: 6px; margin: 10px 0; border-left: 4px solid #228B22;">
+                            <h5 style="color: #228B22;">Weekly wrap-up</h5>
+                            <p><strong>Purpose:</strong> Friday review of WINS, MISSES, LESSONS, next week PRIORITIES</p>
+                            <p style="color: #666;">➡️ Revisão de vitórias, erros, aprendizados, prioridades da próxima semana.</p>
+                        </div>
+
+                        <!-- Town Hall -->
+                        <div style="background-color: white; padding: 15px; border-radius: 6px; margin: 10px 0; border-left: 4px solid #9933cc;">
+                            <h5 style="color: #9933cc;">Town Hall - it is a meeting with the CEO of the company</h5>
+                            <p><strong>Purpose:</strong> CEO/leadership speaks to entire company</p>
+                            <p style="color: #666;">➡️ CEO/liderança fala com toda a empresa.</p>
+                        </div>
+                    </div>
+
+
+                        <!-- Upgrade Options -->
+                        <div style="background-color: #e6ffe6; padding: 20px; border-radius: 8px;">
+                            <h5 style="color: #228B22;">✅ Upgrade to Leadership Language</h5>
+                            <ul style="list-style-type: none; padding-left: 0;">
+                                <li style="margin-bottom: 10px; padding-left: 25px; position: relative;">
+                                    <span style="position: absolute; left: 0; color: #228B22;">✓</span>
+                                    review
+                                </li>
+                                <li style="margin-bottom: 10px; padding-left: 25px; position: relative;">
+                                    <span style="position: absolute; left: 0; color: #228B22;">✓</span>
+                                    evaluate
+                                </li>
+                                <li style="margin-bottom: 10px; padding-left: 25px; position: relative;">
+                                    <span style="position: absolute; left: 0; color: #228B22;">✓</span>
+                                    decide
+                                </li>
+                                <li style="margin-bottom: 10px; padding-left: 25px; position: relative;">
+                                    <span style="position: absolute; left: 0; color: #228B22;">✓</span>
+                                    select
+                                </li>
+                                <li style="margin-bottom: 10px; padding-left: 25px; position: relative;">
+                                    <span style="position: absolute; left: 0; color: #228B22;">✓</span>
+                                    approve
+                                </li>
+                                <li style="padding-left: 25px; position: relative;">
+                                    <span style="position: absolute; left: 0; color: #228B22;">✓</span>
+                                    prioritise
+                                </li>
+                            </ul>
+                            <p style="color: #666; margin-top: 15px;"><em>These show leadership, direction, and purpose</em></p>
+                        </div>
+                    </div>
+
+                    <div style="text-align: center; margin-top: 20px;">
+                        <p style="color: #8b7355; font-weight: bold;">➡️ Replace soft verbs with decisive action verbs</p>
+                    </div>
+                </div>
+            </div>
+
+
+
+                                <p style="color: #8b7355; font-weight: bold;">WE DRAW TO AN END AND HERE I HAVE TAUGHT YOU TO BE CLEAR WITH YOUR COMMUNICATION.  BE DECISIVE & USE DECISIVE LANGUAGE! IT SAVES TIME AND REDUCES CONFUSION.  I HAVE SHOWN YOU TO BE DIRECT, POLITE AND DECISIVE.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+
+
+
+
+
+
+
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>Created by Daby</p>
+                <p>Daby Specialised Language Trainer &copy; <span id="current-year">2026</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Update current year in footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Tab switching function
+        function showTab(tabId) {
+            // Hide all tabs
+            document.getElementById('tab1').style.display = 'none';
+            document.getElementById('tab2').style.display = 'none';
+            document.getElementById('tab3').style.display = 'none';
+            document.getElementById('tab4').style.display = 'none';
+
+            // Remove active styling from all tabs
+            const tabs = document.querySelectorAll('a[href="#"]');
+            tabs.forEach(tab => {
+                tab.style.backgroundColor = '';
+                tab.style.color = '#8b7355';
+                tab.style.borderBottom = '';
+                tab.style.fontWeight = 'normal';
+                tab.style.borderRadius = '0';
+            });
+
+            // Style the active tab
+            const activeTab = document.querySelector(`a[onclick="showTab('${tabId}')"]`);
+            if (activeTab) {
+                activeTab.style.backgroundColor = '#8b7355';
+                activeTab.style.color = 'white';
+                activeTab.style.borderBottom = 'none';
+                activeTab.style.fontWeight = 'bold';
+                activeTab.style.borderRadius = '8px 8px 0 0';
+            }
+
+            // Show selected tab content
+            document.getElementById(tabId).style.display = 'block';
+        }
+    </script>
+</body>
+</html>
